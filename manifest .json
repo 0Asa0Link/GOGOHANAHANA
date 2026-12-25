@@ -1,6 +1,6 @@
 {
-  "name": "ハナハナ設定推測ツール",
-  "short_name": "ハナハナ推測",
+  "name": "GOGO!HANAHANA",
+  "short_name": "GO!HANA",
   "description": "ドラハナ閃光・キンハナ・スタハナ対応の設定推測ツール",
   "start_url": "./index.html",
   "display": "standalone",
