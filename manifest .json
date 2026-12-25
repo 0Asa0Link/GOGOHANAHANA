@@ -1,18 +1,12 @@
 {
   "name": "GOGO!HANAHANA",
   "short_name": "GO!HANA",
-  "description": "ドラハナ閃光・キンハナ・スタハナ対応の設定推測ツール",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#121216",
   "theme_color": "#121216",
   "icons": [
-    {
-      "src": "icon.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
     {
       "src": "icon.png",
       "sizes": "512x512",
